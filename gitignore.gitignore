@@ -1,0 +1,109 @@
+# ===========================================
+# 🧠 eCommerce Visual Search — .gitignore
+# ===========================================
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.h5
+*.log
+*.sqlite3
+*.ipynb_checkpoints/
+
+# ---- Virtual Environment ----
+.venv/
+venv/
+env/
+ENV/
+*.env
+*.venv
+Pipfile
+Pipfile.lock
+poetry.lock
+
+# ---- Jupyter Notebook ----
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+*.nbconvert/
+
+# ---- Streamlit ----
+.streamlit/
+.streamlit-cache/
+.cache/
+.cache_dir/
+db/                    # local Streamlit database/cache files
+
+# ---- macOS System Files ----
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# ---- VSCode / IDE ----
+.vscode/
+.idea/
+*.code-workspace
+anaconda_projects/     # local Anaconda project folders (never push)
+
+# ---- Models & Checkpoints ----
+models/*.keras
+models/*.h5
+models/*.ckpt
+models/*.index
+models/*.data-00000-of-00001
+
+# ---- FAISS Indexes ----
+models/*.index
+data/**/*.index
+
+# ---- Dataset (large raw data) ----
+data/raw/
+data/raw/*
+data/shopee_subset/
+data/shopee-subset/
+data/shopee-product-matching/
+data/shopee_product_matching/
+
+# ---- Processed Data ----
+data/processed/
+data/processed_tuned/
+data/temp/
+output/
+exports/
+runs/
+
+# ---- Temporary / System ----
+*.tmp
+*.bak
+*.swp
+*.old
+*.out
+
+# ---- Logs ----
+logs/
+*.log
+events.out.tfevents.*
+
+# ---- Others ----
+__MACOSX/
+Thumbs.db
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# ---- Ignore local run scripts (if private) ----
+run_local.sh
+test_local.py
+
+# ---- Allow these (explicitly keep README & examples) ----
+!README.md
+!requirements.txt
+!requirements_macos.txt
+!notebooks/

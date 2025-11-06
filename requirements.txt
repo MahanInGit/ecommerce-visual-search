@@ -1,0 +1,7 @@
+streamlit
+faiss-cpu
+pandas
+Pillow
+numpy<2
+matplotlib
+tensorflow==2.16.*
