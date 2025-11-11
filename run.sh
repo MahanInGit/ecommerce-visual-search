@@ -8,7 +8,7 @@ python -m pip install --upgrade pip
 if [[ "$OSTYPE" == "darwin"* ]]; then
   # macOS
   if [[ $(uname -m) == "arm64" ]]; then
-    pip install -r requirements-macos.txt
+    pip install -r requirements_macos.txt
   else
     pip install -r requirements.txt
   fi
